@@ -1,59 +1,15 @@
 {
   "username": "prblydv",
-  "updated_date_utc": "2026-12-31",
-  "period_start": "2026-01-01",
-  "period_end": "2026-12-31",
+  "updated_date_utc": "2027-01-01",
+  "period_start": "2027-01-01",
+  "period_end": "2027-01-01",
   "public_repositories": 21,
   "stars_on_original_public_repositories": 85,
-  "visible_contributions": 151,
-  "active_days": 37,
+  "visible_contributions": 0,
+  "active_days": 0,
   "monthly_visible_contributions": [
     {
-      "month": "2026-01",
-      "count": 77
-    },
-    {
-      "month": "2026-02",
-      "count": 30
-    },
-    {
-      "month": "2026-03",
-      "count": 0
-    },
-    {
-      "month": "2026-04",
-      "count": 5
-    },
-    {
-      "month": "2026-05",
-      "count": 0
-    },
-    {
-      "month": "2026-06",
-      "count": 0
-    },
-    {
-      "month": "2026-07",
-      "count": 0
-    },
-    {
-      "month": "2026-08",
-      "count": 11
-    },
-    {
-      "month": "2026-09",
-      "count": 0
-    },
-    {
-      "month": "2026-10",
-      "count": 26
-    },
-    {
-      "month": "2026-11",
-      "count": 2
-    },
-    {
-      "month": "2026-12",
+      "month": "2027-01",
       "count": 0
     }
   ],
